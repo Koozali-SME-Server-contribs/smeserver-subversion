@@ -1,0 +1,35 @@
+commit 9474a718923752ee97856eb48050dad313fb1b4f
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Tue Aug 11 15:30:17 2015 +0200
+
+    * Tue Aug 11 2015 stephane de Labrusse <stephdl@de-labrusse.fr> 1.7-4
+    - change the subversion url to subversion.apache.org
+
+commit 7ba1c3a24c11b76a1d89ee1146a2bfe6c9de07a2
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Mon Jul 27 23:25:25 2015 +0200
+
+    * Mon Jul 27 2015 stephane de Labrusse <stephdl@de-labrusse.fr> 1.7-3
+    - added AuthBasicProvider external to the http authentication
+    - correct path to pwauth
+
+commit 44edd4da110e1a25439edd8a7b0aa7e622424520
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Mon Jul 27 19:14:15 2015 +0200
+
+    * Mon Jul 27 2015 stephane de Labrusse <stephdl@de-labrusse.fr> 1.7-2
+    - added AuthBasicProvider external to the http authentication
+
+commit 670b91986e6b90c2c64a415cd54e9d553d1e95c9
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri Jul 24 22:47:24 2015 +0200
+
+    * Fri Jul 24 2015 stephane de Labrusse <stephdl@de-labrusse.fr> 1.7-1
+    - first release to sme9
+    - modified redefined sub validate_description
+
+commit 1eb65b6ae49ab444ddd1cc280d28de578ed57ffd
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri Jul 24 22:40:28 2015 +0200
+
+    first commit to SME Server
